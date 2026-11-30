@@ -1,0 +1,6 @@
+{
+  "name": "TELL TALK",
+  "description": "TELL TALK by Danimate Group — Mobile-first AI voice production studio. Give Every Word a Voice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

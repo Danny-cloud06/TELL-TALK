@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09090F" />
+    <title>Offline · TELL TALK</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: #09090f;
+        color: #f5f3ff;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      .card {
+        width: 100%;
+        max-width: 440px;
+        background: #11111b;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 20px;
+        padding: 28px;
+      }
+      .brand {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #a78bfa;
+        text-transform: uppercase;
+        margin: 0 0 8px;
+      }
+      h1 {
+        font-size: 22px;
+        line-height: 1.25;
+        margin: 0 0 12px;
+      }
+      p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #9292a6;
+        margin: 0 0 14px;
+      }
+      .note {
+        background: #09090f;
+        border: 1px solid rgba(103, 232, 249, 0.25);
+        border-radius: 12px;
+        padding: 12px 14px;
+        font-size: 13px;
+        color: #e9d5ff;
+        margin-bottom: 20px;
+      }
+      button {
+        width: 100%;
+        min-height: 46px;
+        border: 0;
+        border-radius: 12px;
+        background: #a78bfa;
+        color: #09090f;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #e9d5ff;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <p class="brand">TELL TALK · Danimate Group</p>
+      <h1>You are currently offline</h1>
+      <p>
+        Cloud AI speech generation, Voice Lab creation, and server Audio Lab processing require an active internet connection.
+      </p>
+      <div class="note">
+        Your saved scripts, projects, and downloaded WAV audio stay safely stored inside this device when you reopen TELL TALK.
+      </div>
+      <button type="button" onclick="window.location.href='/'">Retry Connection</button>
+    </main>
+  </body>
+</html>

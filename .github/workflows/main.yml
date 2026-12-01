@@ -42,6 +42,15 @@ jobs:
       - name: Prepare Android project
         run: |
           if [ ! -d "android" ]; then
+            if [ ! -f "capacitor.config.json" ] && [ ! -f "capacitor.config.ts" ] && [ ! -f "capacitor.config.mts" ] && [ ! -f "capacitor.config.cts" ]; then
+              cat << 'EOF' > capacitor.config.json
+          {
+            "appId": "com.dannycloud.telltalk",
+            "appName": "TELL TALK",
+            "webDir": "dist"
+          }
+          EOF
+            fi
             npx cap add android
           fi
 

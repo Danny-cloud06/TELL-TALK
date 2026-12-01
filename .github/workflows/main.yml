@@ -34,7 +34,7 @@ jobs:
             "build-tools;35.0.0"
 
       - name: Install project dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build web application
         run: npm run build
